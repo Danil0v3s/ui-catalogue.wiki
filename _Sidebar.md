@@ -1,6 +1,6 @@
 **[Home](Home)**
 
-- [Apps](Apps)
+- [Apps](Apps) · [A–Z](Apps-A-Z)
 - [Apps & Screenshots](Apps-and-Screenshots)
 - [Sites](Sites)
 - [UI Elements](UI-Elements)
